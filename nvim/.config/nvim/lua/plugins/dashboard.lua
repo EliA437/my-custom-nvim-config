@@ -10,13 +10,16 @@ local IMG_W, IMG_H = 1080, 1060
 local FPS = 30
 local ID, PID = 4242, 1
 
-local header = [[
-███████╗██╗     ██╗
-██╔════╝██║     ██║
-█████╗  ██║     ██║
-██╔══╝  ██║     ██║
-███████╗███████╗██║
-╚══════╝╚══════╝╚═╝]]
+-- Optional personal banner: put ASCII art in ~/.config/nvim/dashboard-header.txt (untracked,
+-- see .gitignore). If the file is missing, LazyVim's default header is used.
+local header
+do
+  local f = io.open(vim.fn.stdpath("config") .. "/dashboard-header.txt")
+  if f then
+    header = f:read("*a")
+    f:close()
+  end
+end
 
 local frames, timer, idx, geo = {}, nil, 1, nil
 

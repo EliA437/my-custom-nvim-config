@@ -1,4 +1,4 @@
-# dotfiles
+# my-custom-nvim-config
 
 My macOS terminal setup: **kitty** + **tmux** + **Neovim (LazyVim)** + zsh, installable with one command.
 
@@ -17,7 +17,7 @@ My macOS terminal setup: **kitty** + **tmux** + **Neovim (LazyVim)** + zsh, inst
 
 ```sh
 xcode-select --install          # git + compilers
-git clone https://github.com/EliA437/dotfiles.git ~/dotfiles
+git clone https://github.com/EliA437/my-custom-nvim-config.git ~/dotfiles
 cd ~/dotfiles && ./install.sh
 ```
 
@@ -28,6 +28,8 @@ name/email, and syncs Neovim plugins.
 Because configs are symlinks, editing `~/.tmux.conf` etc. edits the repo. Commit and push to sync.
 
 ## Notes
+
+- Optional: put your own ASCII banner in `~/.config/nvim/dashboard-header.txt` to replace the LazyVim start-screen header (the file is git-ignored).
 
 - The Neovim start-screen animation frames (~320 MB) are not tracked; the animation is disabled by default.
 - macOS only. Machine-specific bits in the zsh files (Java, Haskell, Python paths) are guarded, so they do nothing if those tools are absent.
