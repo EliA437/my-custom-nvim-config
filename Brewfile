@@ -1,0 +1,17 @@
+# Core terminal stack
+brew "git"
+brew "gh"
+brew "tmux"
+brew "neovim"
+brew "lazygit"
+brew "ripgrep"
+brew "fd"
+brew "fastfetch"
+brew "glow"
+brew "chafa"
+brew "imagemagick"
+brew "cava"
+brew "openjdk@21"
+
+cask "kitty"
+cask "font-jetbrains-mono-nerd-font"
