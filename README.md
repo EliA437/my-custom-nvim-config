@@ -24,6 +24,17 @@ with a short description each. Edit the list in `zsh/.local/bin/cmds`.
 | `git/` | `~/.gitconfig` | Identity kept out of the repo (`~/.gitconfig.local`) |
 | `Brewfile` | | Every tool and font the setup needs |
 
+## Built for agentic coding
+
+This setup is designed around agentic coding with [Claude Code](https://claude.com/claude-code):
+Claude runs in a terminal pane next to Neovim, and the `<leader>a` keymaps (toggle, focus, resume,
+send selection, accept/deny diffs) connect the editor to it.
+
+It isn't tied to Claude. Any terminal-based AI coding agent (Codex CLI, Gemini CLI, Aider, etc.)
+works in the same tmux panes, and the editor integration lives in a single file,
+`nvim/.config/nvim/lua/plugins/claudecode.lua`, so you can swap it for another agent's plugin
+or remove it.
+
 ## Install (new Mac, Apple Silicon)
 
 ```sh
