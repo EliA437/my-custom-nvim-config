@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# cmds - print my commonly used commands with short descriptions.
+# Edit the entries below; format is: section "Title" then row "command" "description".
+
+B=$'\033[1m'; G=$'\033[38;5;108m'; D=$'\033[38;5;245m'; R=$'\033[0m'
+[ -t 1 ] || { B=; G=; D=; R=; }
+
+section() { printf '\n%s%s%s\n' "$B" "$1" "$R"; }
+row()     { printf '  %s%-34s%s %s%s%s\n' "$G" "$1" "$R" "$D" "$2" "$R"; }
+
+section "Shell"
+row "cmds"                          "show this list"
+row "cd ~/dotfiles && nvim ."       "open my dotfiles repo in Neovim"
+row "k"                             "open a new kitty window"
+row "source ~/.zshrc"               "reload zsh config"
+
+section "tmux (no prefix needed)"
+row "Option+Shift+V"                "split side by side (same directory)"
+row "Option+Shift+B"                "split top/bottom (same directory)"
+row "Option+Arrow keys"             "move between panes"
+row "mouse drag"                    "select text and copy to clipboard"
+row "tmux ls / tmux attach"         "list / reattach sessions"
+row "Ctrl+b d"                      "detach from tmux"
+row "Ctrl+b x"                      "close current pane"
+
+section "kitty"
+row "Ctrl+Shift+F5"                 "reload kitty config"
+row "background_opacity (kitty.conf)" "window transparency (currently 0.6)"
+
+section "Neovim / LazyVim"
+row "<space> e"                     "toggle file explorer"
+row "H  (in explorer)"              "toggle hidden files"
+row "<space> f f"                   "find files"
+row "<space> /"                     "search text in project"
+row "<space> <space>"               "find files (root dir)"
+row "<space> q q"                   "quit all"
+row "<space> l"                     "open Lazy plugin manager"
+row ":Lazy sync"                    "update plugins"
+row ":Inspect"                      "show highlight group under cursor"
+
+section "Claude Code in Neovim"
+row "<space> a c"                   "toggle Claude"
+row "<space> a f"                   "focus Claude"
+row "<space> a r / a C"             "resume / continue last session"
+row "<space> a b"                   "add current buffer to Claude"
+row "<space> a s  (visual)"         "send selection to Claude"
+row "<space> a a / a d"             "accept / deny Claude's diff"
+
+section "Dotfiles repo"
+row "git -C ~/dotfiles status"      "see what changed"
+row "~/dotfiles/install.sh"         "re-link all configs"
+row "install.sh --link-only"        "link configs, skip brew + plugins"
+echo

@@ -2,6 +2,17 @@
 
 My macOS terminal setup: **kitty** + **tmux** + **Neovim (LazyVim)** + zsh, installable with one command.
 
+## Forgot a command or shortcut?
+
+Run this from anywhere in your terminal:
+
+```sh
+cmds
+```
+
+It prints my everyday commands and keybindings (shell, tmux splits, kitty, LazyVim, Claude Code)
+with a short description each. Edit the list in `zsh/.local/bin/cmds`.
+
 ## What's inside
 
 | Folder | Links to | Notes |
@@ -9,7 +20,7 @@ My macOS terminal setup: **kitty** + **tmux** + **Neovim (LazyVim)** + zsh, inst
 | `kitty/` | `~/.config/kitty/` | One Dark theme; launches straight into tmux |
 | `tmux/` | `~/.tmux.conf` | Mouse, pbcopy selection, Alt+arrow panes, minimal UI |
 | `nvim/` | `~/.config/nvim/` | LazyVim with custom plugins/dashboard |
-| `zsh/` | `~/.zshrc`, `~/.zprofile` | Minimal prompt, PATH, aliases |
+| `zsh/` | `~/.zshrc`, `~/.zprofile`, `~/.local/bin/cmds` | Minimal prompt, PATH, aliases, `cmds` cheat sheet |
 | `git/` | `~/.gitconfig` | Identity kept out of the repo (`~/.gitconfig.local`) |
 | `Brewfile` | | Every tool and font the setup needs |
 
