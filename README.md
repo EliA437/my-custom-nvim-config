@@ -1,5 +1,7 @@
 # my-custom-nvim-config
 
+![My terminal setup](assets/screenshot.png)
+
 My macOS terminal setup: **kitty** + **tmux** + **Neovim (LazyVim)** + zsh, installable with one command.
 
 ## Forgot a command or shortcut?
