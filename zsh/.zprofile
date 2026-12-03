@@ -1,7 +1,6 @@
 
-eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+for b in /opt/homebrew/bin/brew /usr/local/bin/brew; do [ -x "$b" ] && eval "$($b shellenv zsh)" && break; done
 
 # Setting PATH for Python 3.14
 # The original version is saved in .zprofile.pysave
-PATH="/Library/Frameworks/Python.framework/Versions/3.14/bin:${PATH}"
-export PATH
+[ -d /Library/Frameworks/Python.framework/Versions/3.14/bin ] && export PATH="/Library/Frameworks/Python.framework/Versions/3.14/bin:$PATH"

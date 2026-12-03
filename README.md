@@ -17,7 +17,7 @@ My macOS terminal setup: **kitty** + **tmux** + **Neovim (LazyVim)** + zsh, inst
 
 ```sh
 xcode-select --install          # git + compilers
-git clone https://github.com/<your-username>/dotfiles.git ~/dotfiles
+git clone https://github.com/EliA437/dotfiles.git ~/dotfiles
 cd ~/dotfiles && ./install.sh
 ```
 
@@ -30,4 +30,5 @@ Because configs are symlinks, editing `~/.tmux.conf` etc. edits the repo. Commit
 ## Notes
 
 - The Neovim start-screen animation frames (~320 MB) are not tracked; the animation is disabled by default.
-- Paths assume Homebrew at `/opt/homebrew` (Apple Silicon).
+- macOS only. Machine-specific bits in the zsh files (Java, Haskell, Python paths) are guarded, so they do nothing if those tools are absent.
+- Want only some of it? Use the files directly, or run `./install.sh --link-only` to skip Homebrew and plugin installs.
