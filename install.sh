@@ -37,6 +37,9 @@ link_package() {
 echo "==> Linking configs"
 for pkg in kitty nvim tmux zsh git; do link_package "$pkg"; done
 
+# Apply the saved theme (default: glass-grass) so kitty's active-theme.conf exists.
+[ -f "$HOME/.config/kitty/active-theme.conf" ] || "$HOME/.local/bin/theme" "$(cat "$HOME/.config/dotfiles-theme" 2>/dev/null || echo glass-grass)"
+
 if [ ! -f "$HOME/.gitconfig.local" ]; then
   read -rp "Git name: " gn; read -rp "Git email: " ge
   printf '[user]\n\tname = %s\n\temail = %s\n' "$gn" "$ge" > "$HOME/.gitconfig.local"

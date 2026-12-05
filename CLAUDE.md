@@ -21,4 +21,5 @@ Each top-level folder is a package whose contents mirror `$HOME`. `install.sh` s
 - Never commit secrets or personal identity (use `*.local` files).
 - When adding a new everyday command or keybinding, also add it to `zsh/.local/bin/cmds` (the `cmds` cheat sheet).
 - Update `README.md` if the install flow or folder table changes.
+- Before pushing any user-facing feature (a new command, keybinding, theme, or anything someone using this setup needs to know about), also update `README.md` to document it.
 - Don't commit or push unless asked.

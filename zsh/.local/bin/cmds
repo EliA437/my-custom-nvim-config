@@ -23,9 +23,14 @@ row "tmux ls / tmux attach"         "list / reattach sessions"
 row "Ctrl+b d"                      "detach from tmux"
 row "Ctrl+b x"                      "close current pane"
 
+section "Theme switching"
+row "theme"                         "show current theme and the available ones"
+row "theme glass-grass"             "translucent + blurred One Dark (default)"
+row "theme grass"                   "plain solid grey, VS Code Dark Modern (#1f1f1f)"
+row "themes live in"                "kitty/.config/kitty/themes/ (restart nvim to apply there)"
+
 section "kitty"
 row "Ctrl+Shift+F5"                 "reload kitty config"
-row "background_opacity (kitty.conf)" "window transparency (currently 0.6)"
 
 section "Neovim / LazyVim"
 row "<space> e"                     "toggle file explorer"

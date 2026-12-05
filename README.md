@@ -15,6 +15,17 @@ cmds
 It prints my everyday commands and keybindings (shell, tmux splits, kitty, LazyVim, Claude Code)
 with a short description each. Edit the list in `zsh/.local/bin/cmds`.
 
+## Switching themes
+
+```sh
+theme               # show the current theme and the available ones
+theme glass-grass   # translucent + blurred One Dark (default)
+theme grass         # plain solid grey, VS Code "Dark Modern" (#1f1f1f)
+```
+
+kitty reloads immediately; restart Neovim to apply the theme there. Add your own by dropping a
+kitty config in `kitty/.config/kitty/themes/` (and re-running `./install.sh --link-only`).
+
 ## What's inside
 
 | Folder | Links to | Notes |
@@ -22,7 +33,7 @@ with a short description each. Edit the list in `zsh/.local/bin/cmds`.
 | `kitty/` | `~/.config/kitty/` | One Dark theme; launches straight into tmux |
 | `tmux/` | `~/.tmux.conf` | Mouse, pbcopy selection, Alt+arrow panes, minimal UI |
 | `nvim/` | `~/.config/nvim/` | LazyVim with custom plugins/dashboard |
-| `zsh/` | `~/.zshrc`, `~/.zprofile`, `~/.local/bin/cmds` | Minimal prompt, PATH, aliases, `cmds` cheat sheet |
+| `zsh/` | `~/.zshrc`, `~/.zprofile`, `~/.local/bin/cmds`, `~/.local/bin/theme` | Minimal prompt, PATH, aliases, `cmds` cheat sheet, `theme` switcher |
 | `git/` | `~/.gitconfig` | Identity kept out of the repo (`~/.gitconfig.local`) |
 | `Brewfile` | | Every tool and font the setup needs |
 
