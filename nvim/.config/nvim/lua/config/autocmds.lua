@@ -31,3 +31,20 @@ local function bottom_pad()
 end
 
 vim.api.nvim_create_autocmd({ "VimEnter", "VimResized" }, { callback = bottom_pad })
+
+-- Reload files changed outside Neovim (e.g. by Claude Code)
+vim.o.autoread = true
+
+local timer = vim.uv.new_timer()
+timer:start(1000, 1000, vim.schedule_wrap(function()
+  -- skip while typing a : command
+  if vim.fn.mode() ~= "c" then
+    vim.cmd("silent! checktime")
+  end
+end))
+
+vim.api.nvim_create_autocmd("FileChangedShellPost", {
+  callback = function()
+    vim.notify("File reloaded from disk", vim.log.levels.INFO)
+  end,
+})
