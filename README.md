@@ -48,6 +48,15 @@ works in the same tmux panes, and the editor integration lives in a single file,
 `nvim/.config/nvim/lua/plugins/claudecode.lua`, so you can swap it for another agent's plugin
 or remove it.
 
+## Local model
+
+`qwen` starts a local Qwen model with [Pi](https://www.npmjs.com/package/@earendil-works/pi-coding-agent)
+and stops it when you quit. Pi asks no permission before running commands, so commit first.
+
+`install.sh` installs `llama.cpp` but not Pi. Install it with
+`npm install -g --prefix ~/.local @earendil-works/pi-coding-agent`, then add the model to
+`~/.pi/agent/models.json` (not tracked here). The first run downloads about 24.5 GB.
+
 ## Install (new Mac, Apple Silicon)
 
 ```sh
