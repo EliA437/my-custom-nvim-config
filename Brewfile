@@ -12,6 +12,7 @@ brew "chafa"
 brew "imagemagick"
 brew "cava"
 brew "openjdk@21"
+brew "llama.cpp"
 
 cask "kitty"
 cask "font-jetbrains-mono-nerd-font"
