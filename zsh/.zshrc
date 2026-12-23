@@ -10,6 +10,18 @@ export PATH="$HOME/.local/bin:$PATH"
 PROMPT='%F{108}%1~%f %F{65}❯%f '
 [ -d "$HOME/tools/pluginval.app" ] && alias pluginval="$HOME/tools/pluginval.app/Contents/MacOS/pluginval"
 
+# "lets code" -> jump to 2027 personal projects
+lets() {
+  if [[ "$1" == "code" ]]; then
+    cd "$HOME/Coding/Personal Projects/2027" || return
+  else
+    echo "usage: lets code" >&2; return 1
+  fi
+}
+
+# Docker Desktop CLI
+export PATH="$PATH:/Applications/Docker.app/Contents/Resources/bin"
+
 # "qwen" -> Pi on the local Qwen model; starts the server, stops it on exit
 qwen() {
   setopt local_options local_traps no_monitor
